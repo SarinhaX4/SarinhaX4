@@ -12,14 +12,14 @@
 
 ### 👩🏻‍💻 Sobre mim
 
-Sou Analista de Infraestrutura DevOps, de Brasília, e estou no 8º semestre de Engenharia de Software na Universidade Católica de Brasília (UCB).
+Sou Analista de Infraestrutura DevOps, de Brasília, e concluo Engenharia de Software (formatura prevista para dezembro de 2026) na Universidade Católica de Brasília (UCB).
 
 Atuei como consultora pela **Oraex Cloud Consulting** (ago/2024 – set/2026), alocada em um ambiente financeiro de grande porte, onde trabalhei com:
 
 - Aplicação de patches em **Oracle WebLogic** (12.2.1.4 / 14.1.1) e **Oracle HTTP Server**, usando OPatch e SPBAT
 - Remediação de vulnerabilidades identificadas pelo **Qualys** em servidores Linux (RHEL), AIX e Windows Server
-- Planejamento e execução de mudanças (GMUDs) via **ServiceNow**, com acesso privilegiado gerenciado pelo **CyberArk**
-- Monitoramento com **Zabbix** e automação de rotinas com **Python**, **Shell Script** e **Ansible**
+- Execução de mudanças (GMUDs) via **ServiceNow**, com acesso privilegiado gerenciado pelo **CyberArk**
+- Monitoramento com **Zabbix** e automação de rotinas com **Shell Script** e **Ansible**
 
 Antes disso, estagiei em Desenvolvimento de Sistemas na **Polícia Federal** (2024), com Oracle APEX, Python, JavaScript e MySQL.
 
@@ -70,14 +70,17 @@ Antes disso, estagiei em Desenvolvimento de Sistemas na **Polícia Federal** (20
 
 | Projeto | Descrição | Stack |
 |---|---|---|
-| [Health Check containerizado](https://github.com/SarinhaX4/NOME-DO-REPO) 🚧 | Serviço de health check em Python com banco PostgreSQL, orquestrado com Docker Compose | Python · PostgreSQL · Docker |
-| [Zé da Fruta](https://github.com/SarinhaX4/NOME-DO-REPO) | Sistema de delivery de frutas com arquitetura REST | Django REST Framework · SQLite · Docker |
+| [hortplus](https://github.com/SarinhaX4/hortplus) | Sistema de gerenciamento de produtos e pedidos: API com autenticação, carrinho e pedidos, e front-end web | NestJS · Next.js · TypeScript · SQLite |
+| [To-Do](https://github.com/SarinhaX4/To-Do) | Aplicação de lista de tarefas em Flask | Python · Flask |
+| [KeepOps](https://github.com/SarinhaX4/KeepOps) | App mobile em React Native (projeto acadêmico) | TypeScript · React Native |
+
+🚧 **Em desenvolvimento:** Health Check containerizado (Python, PostgreSQL e Docker Compose); o repositório será publicado em breve.
 
 ---
 
 ### 🎓 Formação e certificações
 
-- 🎓 Engenharia de Software — Universidade Católica de Brasília (8º semestre)
+- 🎓 Engenharia de Software — Universidade Católica de Brasília (formatura prevista para dez/2026)
 - ☁️ AWS Academy Graduate — Cloud Foundations
 
 ---
