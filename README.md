@@ -73,8 +73,7 @@ Antes disso, estagiei em Desenvolvimento de Sistemas na **Polícia Federal** (20
 | [hortplus](https://github.com/SarinhaX4/hortplus) | Sistema de gerenciamento de produtos e pedidos: API com autenticação, carrinho e pedidos, e front-end web | NestJS · Next.js · TypeScript · SQLite |
 | [To-Do](https://github.com/SarinhaX4/To-Do) | Aplicação de lista de tarefas em Flask | Python · Flask |
 | [KeepOps](https://github.com/SarinhaX4/KeepOps) | App mobile em React Native (projeto acadêmico) | TypeScript · React Native |
-
-🚧 **Em desenvolvimento:** Health Check containerizado (Python, PostgreSQL e Docker Compose); o repositório será publicado em breve.
+| [CareBridge](https://github.com/SarinhaX4/CareBridge) | Projeto de conclusão de curso em equipe (UCB, 2026): plataforma de descoberta de oportunidades de cuidado em saúde. Documentação e links dos repositórios | Stack da equipe: Swift, React, Java e Spring Boot |
 
 ---
 
